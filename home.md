@@ -23,9 +23,8 @@ Simple-CI solves these issues by providing a dead-simple way for the user to run
 More in-depth documentation on commands is available [here](Commands).
 
 ## Syntax
-The complete documentation on pipeline syntax is available [here](Pipeline syntax).
-
-You will also find examples [here](Pipeline examples).
+- The complete documentation on pipeline syntax is available [here](Pipeline syntax).
+- You will also find examples [here](Pipeline examples).
 
 ## Contributing
 Feel free to submit issues is you want to contribute.
