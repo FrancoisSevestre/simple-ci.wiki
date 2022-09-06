@@ -16,7 +16,7 @@ job1:
     - echo "This example uses jobs to perform tasks on different environments"
 job2:
   variables:
-    - difficulty="simple"
+    - difficulty: "simple"
   script:
     - echo "but it's still pretty $difficulty"
 ```
