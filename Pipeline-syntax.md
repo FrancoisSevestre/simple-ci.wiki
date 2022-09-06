@@ -3,7 +3,7 @@
 ## Keywords
 Keywords are used to describe environment and actions performed by the pipeline.
 
-### /stages/ *global only*
+### **_stages_** [global only]
 - Declare stages of the pipeline.
 - The stages will be executed according to the given list order.
 - There is no default stages
@@ -14,7 +14,7 @@ stages:
   - stage2
 ```
 
-### /jobs/ *stage only*
+### **_jobs_** [stage only]
 - Declare the jobs of the stage.
 - If stages are declared, jobs must be declared by referring to the corresponding stage (see syntax).
 - If no stages are declared, jobs will be executed according to the given list order.
@@ -27,7 +27,7 @@ stage1:
     - job2
 ```
 
-### /variables/ *global, stage, job*
+### **_variables_** [global, stage, job]
 - Declare custom variables.
 - Variables can be declared at each levels.
 - Local variables overwrite the global ones locally.
@@ -38,7 +38,7 @@ variables:
   - Key2: "Value2"
 ```
 
-### /inside_docker/ *global, stage, job*
+### **_inside_docker_** [global, stage, job]
 - Perform actions inside a docker image.
 - The repository is clone inside the docker image at the given path.
 #### Syntax
@@ -48,7 +48,7 @@ inside_docker:
   path: /
 ```
 
-### /script/ *global, job*
+### **_script_** [global, job]
 - List the commands to be executed.
 - Can be used at the global if no stages or jobs declared, must be used inside a job otherwise.
 #### Syntax
