@@ -1,5 +1,27 @@
-# Pipeline exemples
-## Basic exemple using stages and jobs
+# Pipeline examples
+## Minimalist example
+``` yaml
+script:
+  - echo "This is as simple as it gets"
+```
+
+## Using jobs
+``` yaml
+jobs:
+  - job1
+  - job2
+ 
+job1:
+  script:
+    - echo "This example uses jobs to perform tasks on different environments"
+job2:
+  variables:
+    - difficulty="simple"
+  script:
+    - echo "but it's still pretty $difficulty"
+```
+
+## Basic example using stages and jobs
 ``` yaml
 variables:
   - GLOBAL_VAR: "Some value"
