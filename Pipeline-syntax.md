@@ -1,4 +1,5 @@
 ## Global organisation of tasks
+``` json
 gobal {
   stage {
     job {
@@ -6,6 +7,7 @@ gobal {
     }
   }
 }
+```
 
 ## Parsing process
 - -> Stages?
