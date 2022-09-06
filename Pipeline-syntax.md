@@ -1,5 +1,6 @@
 ## Global organisation of tasks
-``` json
+
+```json
 gobal {
   stage {
     job {
@@ -10,66 +11,84 @@ gobal {
 ```
 
 ## Parsing process
-- -> Stages?
--- yes -> run stages according to the order, run jobs inside stages concomitantly.
--- no  -> Jobs?
---- yes -> run jobs according to order
---- no  -> run script.
 
+```
+-> Stages?
+   |- yes -> run stages according to the order, run jobs inside stages concomitantly.
+   |- no  -> Jobs?
+             |- yes -> run jobs according to order
+             |- no  -> run script.
+```
 
 ## Keywords
+
 Keywords are used to describe environment and actions performed by the pipeline.
 
-### **_stages_** [global only]
+### **_stages_** \[global only\]
+
 - Declare stages of the pipeline.
 - The stages will be executed according to the given list order.
 - There is no default stages
+
 #### Syntax
-``` yaml
+
+```yaml
 stages:
   - stage1
   - stage2
 ```
 
-### **_jobs_** [stage only]
+### **_jobs_** \[stage only\]
+
 - Declare the jobs of the stage.
 - If stages are declared, jobs must be declared by referring to the corresponding stage (see syntax).
 - If no stages are declared, jobs will be executed according to the given list order.
 - There is no default jobs.
+
 #### Syntax
-``` yaml
+
+```yaml
 stage1:
   jobs:
     - job1
     - job2
 ```
 
-### **_variables_** [global, stage, job]
+### **_variables_** \[global, stage, job\]
+
 - Declare custom variables.
 - Variables can be declared at each levels.
 - Local variables overwrite the global ones locally.
+
 #### Syntax
-``` yaml
+
+```yaml
 variables:
   - Key: "Value"
   - Key2: "Value2"
 ```
 
-### **_inside_docker_** [global, stage, job]
+### **_inside_docker_** \[global, stage, job\]
+
 - Perform actions inside a docker image.
 - The repository is clone inside the docker image at the given path.
+
 #### Syntax
-``` yaml
+
+```yaml
 inside_docker:
   image: nginx:latest
   path: /
 ```
 
-### **_script_** [global, job]
+### **_script_** \[global, job\]
+
 - List the commands to be executed.
 - Can be used at the global if no stages or jobs declared, must be used inside a job otherwise.
+
 #### Syntax
-``` yaml
+
+```yaml
 job1:
   - script:
       - echo "hello"
@@ -77,7 +96,9 @@ job1:
 ```
 
 ## Script exemple
-``` yaml
+This example and others are available [here](Pipeline example).
+
+```yaml
 # Two level task organisation
 variables:
   - GLOBAL_VAR: "Some value"
