@@ -23,8 +23,7 @@ Simple-CI solves these issues by providing a dead-simple way for the user to run
 ## Usage
 - `simple-ci start`: Create the git hook.
 - `simple-ci stop`: Delete git hook (The pipeline will not be executed).
-- `simple-ci exemple`: Create a basic example of .simple-ci.yml file (if it doesn't exists).
-- `simple-ci init`: Create the git hook and the .simple-ci.yml file (start + example).
+- `simple-ci init`: Create the git hook and a .simple-ci.yml file.
 - `simple-ci exec`: Executes the pipeline.
 - `simple-ci cron [time specification]`: Create a cron job.
 
