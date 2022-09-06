@@ -96,7 +96,7 @@ job1:
 ```
 
 ## Script exemple
-This example and others are available [here](Pipeline example).
+This example and others are available [here](Pipeline examples).
 
 ```yaml
 # Two level task organisation
