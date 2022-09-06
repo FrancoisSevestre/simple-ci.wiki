@@ -1,4 +1,19 @@
-# Pipeline syntax
+## Global organisation of tasks
+gobal {
+  stage {
+    job {
+      actions
+    }
+  }
+}
+
+## Parsing process
+- -> Stages?
+-- yes -> run stages according to the order, run jobs inside stages concomitantly.
+-- no  -> Jobs?
+--- yes -> run jobs according to order
+--- no  -> run script.
+
 
 ## Keywords
 Keywords are used to describe environment and actions performed by the pipeline.
