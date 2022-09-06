@@ -1,4 +1,3 @@
-# Pipeline examples
 ## Minimalist example
 ``` yaml
 script:
