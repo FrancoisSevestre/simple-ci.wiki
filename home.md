@@ -19,11 +19,13 @@ Simple-CI solves these issues by providing a dead-simple way for the user to run
 - `simple-ci init`: Create the git hook and the .simple-ci.yml file (start + example).
 - `simple-ci exec`: Executes the pipeline.
 - `simple-ci cron [time specification]`: Create a cron job.
-More in-depth documentation on commands is available here.
+
+More in-depth documentation on commands is available [here](Commands).
 
 ## Syntax
-The complete documentation on pipeline syntax is available here.
-You will also find examples here.
+The complete documentation on pipeline syntax is available [here](Pipeline syntax).
+
+You will also find examples [here](Pipeline examples).
 
 ## Contributing
 Feel free to submit issues is you want to contribute.
