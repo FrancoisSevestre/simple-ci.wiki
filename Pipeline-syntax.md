@@ -84,7 +84,6 @@ stage2:
     - job3
 
 job1:
-  stage: stage1
   script:
     - echo "This is the first job."
 
@@ -92,12 +91,10 @@ job2:
   inside_docker:
     image: ruby:2.7
     path: /tmp/
-  stage: stage1
   script:
     - echo "This is the second job."
 
 job3:
-  stage: stage2
-  script:
+    script:
     - echo "This is the third job, that executes after stage1 if finished."
 ```
