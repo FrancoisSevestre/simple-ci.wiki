@@ -12,6 +12,14 @@ Simple-CI solves these issues by providing a dead-simple way for the user to run
   3. Commit a change with git and let the pipeline execute
   4. Profit
 
+## Installation and dependencies
+### Dependencies:
+- bash
+- git
+- yq
+
+### Installation:
+
 ## Usage
 - `simple-ci start`: Create the git hook.
 - `simple-ci stop`: Delete git hook (The pipeline will not be executed).
