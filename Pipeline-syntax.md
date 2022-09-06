@@ -1,1 +1,103 @@
-### nothing yet
+# Pipeline syntax
+
+## Keywords
+Keywords are used to describe environment and actions performed by the pipeline.
+
+### /stages/ *global only*
+- Declare stages of the pipeline.
+- The stages will be executed according to the given list order.
+- There is no default stages
+#### Syntax
+``` yaml
+stages:
+  - stage1
+  - stage2
+```
+
+### /jobs/ *stage only*
+- Declare the jobs of the stage.
+- If stages are declared, jobs must be declared by referring to the corresponding stage (see syntax).
+- If no stages are declared, jobs will be executed according to the given list order.
+- There is no default jobs.
+#### Syntax
+``` yaml
+stage1:
+  jobs:
+    - job1
+    - job2
+```
+
+### /variables/ *global, stage, job*
+- Declare custom variables.
+- Variables can be declared at each levels.
+- Local variables overwrite the global ones locally.
+#### Syntax
+``` yaml
+variables:
+  - Key: "Value"
+  - Key2: "Value2"
+```
+
+### /inside_docker/ *global, stage, job*
+- Perform actions inside a docker image.
+- The repository is clone inside the docker image at the given path.
+#### Syntax
+``` yaml
+inside_docker:
+  image: nginx:latest
+  path: /
+```
+
+### /script/ *global, job*
+- List the commands to be executed.
+- Can be used at the global if no stages or jobs declared, must be used inside a job otherwise.
+#### Syntax
+``` yaml
+job1:
+  - script:
+      - echo "hello"
+      - echo "world"
+```
+
+## Script exemple
+``` yaml
+# Two level task organisation
+variables:
+  - GLOBAL_VAR: "Some value"
+
+stages:
+  - stage1
+  - stage2
+
+stage1:
+  variables:
+    - MYVAR: "my value"
+  jobs:
+    - job1
+    - job2
+
+stage2:
+  inside_docker:
+    image: ruby:2.7
+    path: /tmp/
+  jobs:
+    - job3
+
+job1:
+  stage: stage1
+  script:
+    - echo "This is the first job."
+
+job2:
+  inside_docker:
+    image: ruby:2.7
+    path: /tmp/
+  stage: stage1
+  script:
+    - echo "This is the second job."
+
+job3:
+  stage: stage2
+  script:
+    - echo "This is the third job, that executes after stage1 if finished."
+```
