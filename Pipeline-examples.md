@@ -1,7 +1,6 @@
 # Pipeline exemples
 ## Basic exemple using stages and jobs
 ``` yaml
-# Two level task organisation
 variables:
   - GLOBAL_VAR: "Some value"
 
