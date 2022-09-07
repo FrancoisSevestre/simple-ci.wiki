@@ -64,8 +64,8 @@ stage1:
 
 ```yaml
 variables:
-  - Key: "Value"
-  - Key2: "Value2"
+  Key: "Value"
+  Key2: "Value2"
 ```
 
 ### **_inside_docker_** \[global, stage, job\]
@@ -101,7 +101,7 @@ This example and others are available [here](Pipeline examples).
 ```yaml
 # Two level task organisation
 variables:
-  - GLOBAL_VAR: "Some value"
+  GLOBAL_VAR: "Some value"
 
 stages:
   - stage1
@@ -109,7 +109,7 @@ stages:
 
 stage1:
   variables:
-    - MYVAR: "my value"
+    MYVAR: "my value"
   jobs:
     - job1
     - job2
