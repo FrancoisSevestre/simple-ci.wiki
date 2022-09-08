@@ -12,4 +12,5 @@ This command will execute the pipeline without waiting for a commit.
 .
 # `simpleci cron [time specification]`
 This command will create a cron job for the execution of the pipeline following the time specification formatted for cron.
+
 For instance: `simpleci cron "* * * * *"` will enable execution of the pipeline every minutes.
