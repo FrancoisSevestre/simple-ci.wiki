@@ -5,4 +5,5 @@
 #### Pipeline
 - [Syntax](Pipeline syntax)
 - [Examples](Pipeline example)
-#### [Commands](Commands)
+#### Usage
+- [Commands](Commands)
