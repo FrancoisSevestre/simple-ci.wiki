@@ -21,9 +21,9 @@ job2:
 ```
 
 ## Basic example using stages and jobs
-``` yaml
+```yaml
 variables:
-  - GLOBAL_VAR: "Some value"
+  - GLOBAL_VAR: "last"
 
 stages:
   - stage1
@@ -31,7 +31,7 @@ stages:
 
 stage1:
   variables:
-    - MYVAR: "my value"
+    - MYVAR: "second"
   jobs:
     - job1
     - job2
@@ -52,9 +52,9 @@ job2:
     image: ruby:2.7
     path: /tmp/
   script:
-    - echo "This is the second job."
+    - echo "This is the $MYVAR job."
 
 job3:
     script:
-    - echo "This is the third job, that executes after stage1 if finished."
+    - echo "This is the $GLOBAL_VAR job, that will be executed after stage1 is completed."
 ```
