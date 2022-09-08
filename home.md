@@ -9,11 +9,11 @@ This allows a quick start of the pipeline setup: the user knows it's environment
 See the [installation page](Installation).
 
 ## Usage
-- `simple-ci start`: Create the git hook.
-- `simple-ci stop`: Delete git hook (The pipeline will not be executed).
-- `simple-ci init`: Create the git hook and a .simple-ci.yml file.
-- `simple-ci exec`: Executes the pipeline.
-- `simple-ci cron [time specification]`: Create a cron job.
+- `simpleci start`: Create the git hook.
+- `simpleci stop`: Delete git hook (The pipeline will not be executed).
+- `simpleci init`: Create the git hook and a .simple-ci.yml file.
+- `simpleci exec`: Executes the pipeline.
+- `simpleci cron [time specification]`: Create a cron job.
 
 More in-depth documentation on commands is available [here](Commands).
 
