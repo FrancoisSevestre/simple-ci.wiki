@@ -1,5 +1,6 @@
-#Summary
+# Summary
 ## [Home page](Home)
-## Pipeline syntax
-## Pipeline example
-## Commands
+## Pipeline
+### [Syntax](Pipeline syntax)
+### [Examples](Pipeline example)
+## [Commands](Commands)
