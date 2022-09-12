@@ -15,7 +15,7 @@ job1:
     - echo "This example uses jobs to perform tasks on different environments"
 job2:
   variables:
-    - difficulty: "simple"
+    difficulty: "simple"
   script:
     - echo "but it's still pretty $difficulty"
 ```
@@ -23,7 +23,7 @@ job2:
 ## Basic example using stages and jobs
 ```yaml
 variables:
-  - GLOBAL_VAR: "last"
+  GLOBAL_VAR: "last"
 
 stages:
   - stage1
@@ -31,7 +31,7 @@ stages:
 
 stage1:
   variables:
-    - MYVAR: "second"
+    MYVAR: "second"
   jobs:
     - job1
     - job2
