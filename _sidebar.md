@@ -5,6 +5,6 @@
 - [Install from source](Installation)
 #### Pipeline
 - [Syntax](Pipeline syntax)
-- [Examples](Pipeline example)
+- [Examples](Pipeline examples)
 #### Usage
 - [Commands](Commands)
