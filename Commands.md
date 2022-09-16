@@ -9,7 +9,9 @@ This command will delete the git hook and avoid pipeline execution after a commi
 
 # `simpleci exec`
 This command will execute the pipeline without waiting for a commit.
-.
+Options:
+- `--file|-f [path/to/file]`: Use the given file instead of .simple-ci.yml
+
 # `simpleci cron [time specification]`
 This command will create a cron job for the execution of the pipeline following the time specification formatted for cron.
 
