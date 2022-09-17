@@ -71,7 +71,7 @@ variables:
 ### **_inside_docker_** \[global, stage, job\]
 
 - Perform actions inside a docker image.
-- The repository is clone inside the docker image at the given path.
+- The repository is cloned inside the docker image at the given path.
 
 #### Syntax
 
@@ -95,8 +95,22 @@ job1:
       - echo "world"
 ```
 
+### **_artifacts_** \[global, stage, job\]
+
+- Save files from the temporary ones created during the script execution.
+- The files listed will be placed in the artifacts folder next to the git folder (git folder name + "-artifacts")
+
+#### Syntax
+
+```yaml
+artifacts:
+  - compiled_binary
+  - logs/compilation.log
+```
+
 ## Script exemple
-This example and others are available [here](Pipeline examples).
+
+This example and others are available [here](Pipeline%20examples).
 
 ```yaml
 # Two level task organisation
