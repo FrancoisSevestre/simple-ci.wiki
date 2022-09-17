@@ -54,6 +54,21 @@ stage1:
     - job2
 ```
 
+### **_script_** \[global, job\]
+
+- List the commands to be executed.
+- Can be used at the global if no stages or jobs declared, must be used inside a job otherwise.
+- Note: commands will be executed with _bash_ in local and with _sh_ inside docker.
+
+#### Syntax
+
+```yaml
+job1:
+  - script:
+      - echo "hello"
+      - echo "world"
+```
+
 ### **_variables_** \[global, stage, job\]
 
 - Declare custom variables.
@@ -72,6 +87,7 @@ variables:
 
 - Perform actions inside a docker image.
 - The repository is cloned inside the docker image at the given path.
+- Note: commands from script will be executed with _sh_ inside docker.
 
 #### Syntax
 
@@ -81,23 +97,9 @@ inside_docker:
   path: /
 ```
 
-### **_script_** \[global, job\]
+### **_artifacts_** \[global (only if not jobs are defined), job\]
 
-- List the commands to be executed.
-- Can be used at the global if no stages or jobs declared, must be used inside a job otherwise.
-
-#### Syntax
-
-```yaml
-job1:
-  - script:
-      - echo "hello"
-      - echo "world"
-```
-
-### **_artifacts_** \[global (only if not jobs), job\]
-
-- Save files from the temporary ones created during the script execution.
+- Save files from the temporary directory created during the script execution.
 - The files listed will be placed in the artifacts folder next to the git folder (git folder name + "-artifacts")
 
 #### Syntax
@@ -137,8 +139,12 @@ stage2:
     - job3
 
 job1:
+  artifacts:
+    paths:
+      - new_file
   script:
     - echo "This is the first job."
+    - touch new_file
 
 job2:
   inside_docker:
