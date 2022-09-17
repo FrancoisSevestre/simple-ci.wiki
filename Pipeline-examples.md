@@ -44,8 +44,12 @@ stage2:
     - job3
 
 job1:
+  artifacts:
+    paths:
+      - new_file
   script:
     - echo "This is the first job."
+    - touch new_file
 
 job2:
   inside_docker:
