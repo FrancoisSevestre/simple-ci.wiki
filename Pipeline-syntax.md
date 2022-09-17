@@ -104,8 +104,9 @@ job1:
 
 ```yaml
 artifacts:
-  - compiled_binary
-  - logs/compilation.log
+  paths:
+    - compiled_binary
+    - logs/compilation.log
 ```
 
 ## Script exemple
