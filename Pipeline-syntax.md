@@ -95,7 +95,7 @@ job1:
       - echo "world"
 ```
 
-### **_artifacts_** \[global, stage, job\]
+### **_artifacts_** \[global (only if not jobs), job\]
 
 - Save files from the temporary ones created during the script execution.
 - The files listed will be placed in the artifacts folder next to the git folder (git folder name + "-artifacts")
