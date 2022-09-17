@@ -62,3 +62,14 @@ job3:
     script:
     - echo "This is the $GLOBAL_VAR job, that will be executed after stage1 is completed."
 ```
+
+## Minimalist example with artifacts and variables
+``` yaml
+variables:
+  file_name: "super"
+artifacts:
+  paths:
+    - super
+script:
+  - echo "this message will be saved in artifacts" > $file_name
+```
