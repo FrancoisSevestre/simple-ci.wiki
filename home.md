@@ -4,8 +4,9 @@ You should find a complete documentation on simple-ci. If not, please create an 
 [[_TOC_]]
 
 ## Phylosophy
-Simple-CI aims to be simple by executing pipelines locally on the user's development machine.
-This allows a quick start of the pipeline setup: the user knows it's environment, what packages are available, where his files are located, his network, etc... The pipeline can then be refined to use sandboxed environment like docker and make use of stage dependant variables and ultimately be portable to any machine.
+CI/CD pipelines are powerfull tools for application development but are often tidious to setup and rely on resource-consuming tools like gitlab and jenkins.
+Simple-CI aims to be _simple_ by executing CI/CD pipelines directly on the user's development environment.
+This allows a quick start of the pipeline setup. Indeed, the user knows it's environment, what packages are available, where his files are located, his network, etc... The pipeline can then be refined to use sandboxed environment like docker and make use of stage dependant variables and ultimately be portable to any machine.
 
 ## Installation
 See the [installation page](Installation).
