@@ -19,7 +19,7 @@ See the [installation page](Installation).
 More in-depth documentation on commands is available [here](Commands).
 
 ## Syntax
-- The complete documentation on pipeline syntax is available [here](Pipeline_syntax).
+- The complete documentation on pipeline syntax is available [here](Pipeline-syntax).
 - You will also find examples [here](Pipeline_examples).
 
 ## Contributing
