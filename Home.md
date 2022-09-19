@@ -1,8 +1,6 @@
 # Welcome to Simple-CI wiki
 You should find a complete documentation on simple-ci. If not, please create an issue.
 
-[[_TOC_]]
-
 ## Phylosophy
 CI/CD pipelines are powerfull tools for application development but are often tidious to setup and rely on resource-consuming tools like gitlab and jenkins.
 Simple-CI aims to be _simple_ by executing CI/CD pipelines directly on the user's development environment.
