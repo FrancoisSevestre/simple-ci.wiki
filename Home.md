@@ -19,8 +19,8 @@ See the [installation page](Installation).
 More in-depth documentation on commands is available [here](Commands).
 
 ## Syntax
-- The complete documentation on pipeline syntax is available [here](Pipeline syntax).
-- You will also find examples [here](Pipeline examples).
+- The complete documentation on pipeline syntax is available [here](Pipeline_syntax).
+- You will also find examples [here](Pipeline_examples).
 
 ## Contributing
 Feel free to submit issues is you want to contribute.
